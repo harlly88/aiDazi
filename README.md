@@ -74,6 +74,10 @@ flutter build windows  # Windows
 
 提供**复刻专属人物**，推荐**省钱优质大模型**接入，加入**交流群**等服务。
 
+## 演示视频：
+
+[搭子ai，开源项目，MIT协议。_哔哩哔哩_bilibili](https://www.bilibili.com/video/BV17pk4zhELX/)
+
 ## 💖 感谢
 
 本软件基于 [MoeTalk](https://github.com/shinnpuru/MoeTalk)（及其上游 [MisonoTalk](https://github.com/k96e/MisonoTalk)）二次开发，面向国内用户做了全面国产化改造。
